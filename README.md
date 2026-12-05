@@ -34,3 +34,7 @@ Git · GitHub · VS Code
 ---
 
 *"Turning ideas into code, one project at a time."*
+
+### 🛠️ Tech Stack
+
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,cpp,c,git,github,vscode)](https://skillicons.dev)
