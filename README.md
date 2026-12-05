@@ -28,8 +28,8 @@ Git · GitHub · VS Code
 
 ### 📫 Connect With Me
 
-- LinkedIn: [Your LinkedIn Profile](YOUR_LINKEDIN_URL)
-- GitHub: [My GitHub](https://github.com/YOUR_USERNAME)
+- LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/prakhar-raj-chauhan-6460761b6/)
+- GitHub: [My GitHub](https://github.com/prakharrc)
 
 ---
 
